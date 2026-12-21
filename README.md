@@ -33,19 +33,20 @@
 
 ### 업데이트
 
-문서를 저장하고 Leaf PDF를 종료한 뒤 현재 버전에 맞는 파일 하나를 실행한다. **Ctrl+Alt+U**로 버전을 확인할 수 있다.
+앱을 열면 새 버전을 확인한다. 알림에서 설치 여부를 선택한다. 직접 설치하려면 문서를 저장하고 앱을 종료한 뒤 아래 파일 중 하나를 실행한다. **Ctrl+Alt+U**로 현재 버전을 확인할 수 있다.
 
-| 현재 설치 상태 | 받을 파일 |
+| 현재 버전 | 0.9.13 다운로드 |
 | --- | --- |
-| 처음 설치하거나 버전을 모르는 경우 | [전체 설치 파일 · 667.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/latest/download/LeafPDF-Setup.exe) |
-| 0.9.9 | [0.9.9 → 0.9.12 패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.12/LeafPDF-Patch.exe) |
-| 0.9.8 | [0.9.8 → 0.9.12 업데이트 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.12/LeafPDF-0.9.12-Setup.exe) |
+| 처음 설치하거나 버전을 모를 때 | [전체 설치 파일 · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Setup.exe) |
+| 0.9.12 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Patch.exe) |
+| 0.9.9 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-from-0.9.9.exe) |
+| 0.9.8 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-Setup.exe) |
 
-0.9.8과 0.9.9는 앱을 열 때도 업데이트를 확인한다. 설치 상태가 달라 패치가 적용되지 않으면 전체 설치 파일을 사용한다. 0.9.12는 처음 인터넷에 연결해 실행할 때 자동으로 등록하고 이후 실행할 때마다 새 버전을 확인한다. 오프라인에서도 PDF를 읽을 수 있다.
+패치가 맞지 않으면 전체 설치 파일을 사용한다. [0.9.13 라이브러리 소스](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Library-Sources.zip)는 별도로 무료 제공하며 설치에 필요하지 않다.
 
-### 사용 시간 공유
+### 오류 정보 전송
 
-처음 실행할 때 **공유 안 함**을 선택해도 읽기, 편집, 업데이트를 모두 사용할 수 있다. **시간 공유**를 선택하면 운영자는 설치 환경별로 최근 30일간의 일일 활성 창 시간을 확인할 수 있다. **Ctrl+Alt+U**에서 설정을 변경한다.
+0.9.13은 사용 시간을 측정하거나 보내지 않는다. **자동으로 보내기**를 선택하면 오류가 발생했을 때 오류 종류와 앱 버전을 보낸다. 기본 선택은 **보내지 않기**이며 어느 쪽을 선택해도 모든 기능을 쓸 수 있다. **Ctrl+Alt+U**에서 언제든 변경할 수 있다.
 
 [개인정보 안내](PRIVACY.md#한국어) · [오류 제보 및 기능 제안](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 
@@ -72,19 +73,20 @@ Leaf PDF remembers your reading position and zoom level automatically. A **●**
 
 ### Updates
 
-Save your documents and close Leaf PDF before running one of the files below. Press **Ctrl+Alt+U** to check your version.
+Leaf PDF checks for updates at startup. Choose whether to install when prompted. To update manually, press **Ctrl+Alt+U** to check your version, save your documents, close the app and run one file.
 
-| Current installation | Download |
+| Current version | Download 0.9.13 |
 | --- | --- |
-| First install or unsure of your version | [Full installer · 667.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/latest/download/LeafPDF-Setup.exe) |
-| 0.9.9 | [Patch from 0.9.9 to 0.9.12 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.12/LeafPDF-Patch.exe) |
-| 0.9.8 | [Update from 0.9.8 to 0.9.12 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.12/LeafPDF-0.9.12-Setup.exe) |
+| First install or unsure | [Full installer · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Setup.exe) |
+| 0.9.12 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Patch.exe) |
+| 0.9.9 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-from-0.9.9.exe) |
+| 0.9.8 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-Setup.exe) |
 
-Versions 0.9.8 and 0.9.9 also check for updates at startup. Use the full installer if a patch cannot be applied. Version 0.9.12 registers for updates on its first online launch and checks for new versions at startup. You can keep reading offline.
+Use the full installer if a patch cannot be applied. The [corresponding library sources for 0.9.13](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Library-Sources.zip) are free to download separately. They are optional for installation.
 
-### Usage time sharing
+### Optional error reports
 
-Select **공유 안 함** (Do not share) at first launch to keep usage time private. Reading, editing and updates remain available. With **시간 공유** (Share time) enabled, the publisher can see daily foreground time per installation for the last 30 days. Press **Ctrl+Alt+U** to change this setting.
+Version 0.9.13 does not measure or send usage time. Select **자동으로 보내기** (Send automatically) to report the error category and app version when a problem occurs. The default is **보내지 않기** (Do not send). All features remain available either way. Press **Ctrl+Alt+U** to change this later.
 
 [Privacy notice](PRIVACY.md#english) · [Report a bug or suggest a feature](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 

@@ -4,7 +4,7 @@
 
 ## 한국어
 
-Windows용 Leaf PDF 0.9.12 기준 · [사용 안내로 돌아가기](README.md#한국어)
+Windows용 Leaf PDF 0.9.13 기준 · [사용 안내로 돌아가기](README.md#한국어)
 
 ### 문서와 읽기 기록
 
@@ -14,18 +14,19 @@ Windows용 Leaf PDF 0.9.12 기준 · [사용 안내로 돌아가기](README.md#�
 
 ### 설치와 업데이트
 
-- 설치 파일과 이전 버전용 패치는 GitHub에서 내려받는다. 0.9.12는 처음 인터넷에 연결해 실행할 때 Google Apps Script로 운영하는 Leaf PDF 업데이트 서버에 자동 등록한다. Google 계정은 필요 없다.
-- 앱은 임의로 생성한 설치 식별값과 앱 버전, 배포 경로를 식별하는 값과 등록에 필요한 확인값을 사용한다. 서버는 설치 식별값의 해시, 마지막 확인 버전과 날짜를 저장해 등록 수와 최근 7일·30일 업데이트 확인 수를 집계한다. 이 정보는 사용 시간 공유를 꺼도 업데이트 확인에 사용한다.
-- 새 버전이 있으면 사용자가 설치 여부를 결정한다. 앱은 업데이트 서버에서 받은 패치의 발행자 서명과 파일 내용을 검증한다. 인터넷에 연결하지 못하면 다음 실행에서 다시 확인한다.
-- 업데이트와 통계 전송에 PDF 본문, 파일명, 파일 경로, 검색어, 주석, 읽기 위치 또는 Windows 계정 이름을 포함하지 않는다.
+GitHub에서 설치 파일을 받는다. 인터넷에 연결한 상태에서 처음 실행하면 앱이 Google Apps Script로 운영하는 업데이트 서버에 자동 등록한다. Google 계정은 필요 없다. 앱은 실행할 때 새 버전을 확인하고 사용자가 설치를 선택하면 패치를 내려받아 서명과 파일을 검증한다. 인터넷 없이도 PDF를 읽을 수 있다.
 
-### 선택 사항인 사용 시간 공유
+앱은 업데이트를 위해 임의로 만든 설치 인증값, 앱 버전, 배포 경로 식별값과 등록에 필요한 확인값을 사용한다. 서버는 등록 확인용으로 설치 인증값의 해시를 보관한다. 업데이트 확인은 오류 정보 전송 설정과 관계없이 작동한다.
 
-기본 선택은 **공유 안 함**이다. 거절해도 모든 기능을 사용할 수 있다. **Ctrl+Alt+U**에서 언제든지 변경할 수 있다.
+### 오류 정보 전송 선택
 
-공유에 동의하면 앱은 Leaf PDF 창이 활성 상태인 시간을 한국 시간 기준 날짜별로 합산해 초 단위로 보낸다. 창을 최소화하거나 다른 앱을 사용하는 시간은 제외한다. 창을 켜 둔 채 자리를 비운 시간은 포함될 수 있다. 오프라인 기록은 다음 연결 시 전송할 수 있다.
+기본 선택은 **보내지 않기**다. **자동으로 보내기**를 선택하면 PDF 열기, 주석 사본 저장, 읽기 기록 불러오기 또는 저장 중 문제가 생겼을 때 앱 버전과 오류 종류를 공통 배포 확인값과 함께 보낸다. 같은 종류는 앱을 한 번 실행하는 동안 최대 한 번 보고한다. 서버는 버전과 종류별 건수만 집계한다.
 
-운영자는 비공개 Google Drive 보고서에서 최근 30일의 일별 합계와 설치 환경별 사용 시간을 확인한다. 같은 Windows 사용자 환경에는 고정 번호가 붙는다. 한 사람이 여러 기기를 쓰면 여러 설치로 집계될 수 있다. 공유를 끄면 앱은 새 시간 전송을 중단하고 기기에 저장한 시간 기록을 지운다. 이미 보낸 기록은 즉시 사라지지 않으며, 보고서가 갱신될 때 최근 30일 범위를 벗어난 기록을 정리한다.
+오류 보고에는 설치별 식별값이나 오류 메시지 원문을 넣지 않는다. 업데이트와 오류 보고 모두 PDF 내용, 파일명, 경로, 검색어, 주석, 읽기 위치와 Windows 계정 이름을 보내지 않는다. **Ctrl+Alt+U**에서 언제든 선택을 바꿀 수 있다. 전송을 꺼도 모든 기능을 사용할 수 있다.
+
+### 이전 버전의 사용 시간
+
+0.9.13은 사용 시간을 측정하거나 전송하지 않는다. 이전 동의는 오류 보고에 적용하지 않는다. 0.9.12에서 시간 공유를 켰다면 업데이트하거나 **Ctrl+Alt+U**에서 공유를 끌 때까지 앱이 측정과 전송을 시도할 수 있다. 서버는 새 시간 기록을 저장하지 않는다. 이미 저장된 비공개 기록은 이번 변경으로 삭제하지 않았다.
 
 ### 문의 전에 확인할 사항
 
@@ -33,7 +34,7 @@ Windows용 Leaf PDF 0.9.12 기준 · [사용 안내로 돌아가기](README.md#�
 
 ## English
 
-Leaf PDF 0.9.12 for Windows · [Back to the guide](README.md#english)
+Leaf PDF 0.9.13 for Windows · [Back to the guide](README.md#english)
 
 ### Documents and reading history
 
@@ -43,18 +44,19 @@ Leaf PDF 0.9.12 for Windows · [Back to the guide](README.md#english)
 
 ### Installation and updates
 
-- GitHub hosts the installer and patches for older versions. On its first online launch, 0.9.12 registers with the Leaf PDF update service hosted on Google Apps Script. No Google account is required.
-- The app uses a random installation identifier, the app version, a distribution channel identifier and a registration proof. The service stores a hash of the installation identifier, the last reported version and the date of the last update check. The publisher can count registrations and installations that checked for updates in the last 7 and 30 days. Update checks continue when time sharing is disabled.
-- You choose whether to install an available update. The app verifies the publisher’s signature on the patch manifest and checks the downloaded file. If the connection fails, the app retries on the next launch.
-- Update and usage requests exclude PDF contents, filenames, paths, search terms, annotations, reading position and Windows account names.
+GitHub hosts the installer. The first online launch registers the app with the Leaf PDF update service on Google Apps Script. No Google account is required. The app checks for updates at startup. If you choose to install one, it downloads the patch and verifies the signed manifest and file. Reading works offline.
 
-### Optional usage time sharing
+Updates use a random installation credential, the app version, a distribution channel identifier and a registration proof. The service stores a hash of the credential to recognize registered installations. Update checks work independently of error reporting.
 
-**공유 안 함** (Do not share) is the default choice. All features remain available if you decline. Press **Ctrl+Alt+U** to change your choice.
+### Optional error reports
 
-If you opt in, the app reports daily foreground time in seconds by calendar day in Korean time. Minimized windows and time spent in other apps are excluded. Time away from the keyboard can count while the window is active. Offline totals may be sent when connectivity returns.
+The default is **보내지 않기** (Do not send). If you select **자동으로 보내기** (Send automatically), the app sends the version and error category with a shared distribution proof when opening a PDF, saving an annotated copy or loading or saving reading history fails. Each category is reported at most once per launch. The service counts reports by version and category.
 
-A private Google Drive report shows the publisher daily totals and usage by installation for the last 30 days. Each Windows user environment has a stable number. A person using multiple devices may appear more than once. Turning sharing off stops new time reports and clears local time records. Previously reported totals remain until the report refreshes and the dates fall outside the 30-day window.
+Reports exclude installation identifiers and raw error messages. Neither updates nor reports include PDF contents, file names, paths, search queries, annotations, reading positions or Windows account names. Change your choice at any time with **Ctrl+Alt+U**. All features work with reporting disabled.
+
+### Usage time in earlier versions
+
+Version 0.9.13 does not measure or send usage time. Previous consent does not enable error reports. If you enabled time sharing in 0.9.12, that version may continue measuring time and attempting uploads until you update or switch sharing off with **Ctrl+Alt+U**. The service discards those uploads. Previously saved private records were retained.
 
 ### Before posting an issue
 
