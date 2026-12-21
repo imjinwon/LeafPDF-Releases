@@ -1,2 +1,77 @@
-# LeafPDF-Releases
-Leaf PDF for Windows - releases and updates
+<div align="center">
+  <img src="docs/leaf.png" width="80" alt="Leaf PDF">
+  <h1>Leaf PDF</h1>
+  <p>논문과 교재를 두 쪽씩 읽고, 형광펜과 메모를 담은 PDF 사본을 저장한다.<br>
+  Read two pages at a time and save your highlights and notes in a separate PDF.</p>
+  <p><a href="#한국어">한국어</a> · <a href="#english">English</a></p>
+  <p><strong><a href="https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-Setup.exe">Windows용 다운로드 · Download for Windows</a> · 0.9.9 · x64 · 666.8 MB</strong><br>
+  <a href="https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-from-0.9.8.exe">0.9.8 전용 패치 · Patch for 0.9.8 (8.8 MB)</a>　·　<a href="https://github.com/imjinwon/LeafPDF-Releases/releases/latest">변경 내역 · Release notes</a>　·　<a href="PRIVACY.md">개인정보 안내 · Privacy</a></p>
+</div>
+
+![예시 교재의 두 쪽 보기와 목차, 형광펜, 페이지 메모 · A sample textbook in two-page view with the outline, a highlight and a page note](docs/reader.png)
+
+## 한국어
+
+### 처음 설치할 때
+
+[Windows용 설치 파일](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-Setup.exe)을 실행한다. Python을 따로 설치하거나 계정을 만들 필요가 없다. 설치할 때 바탕화면 바로가기를 추가할 수 있다.
+
+**열기**를 누르거나 PDF를 창에 끌어 놓는다. 위 화면처럼 책을 펼쳐 읽으려면 **두 쪽 보기**를 누른다. 같은 버튼을 다시 누르면 읽던 쪽에서 한 쪽 보기로 돌아간다.
+
+### 자주 쓰는 기능
+
+- **본문과 참고 문헌을 대조할 때**는 **독립 분할**을 누른다. 한쪽에 본문을 띄워 두고 다른 쪽에서 참고 문헌을 찾는다. 양쪽의 위치와 배율을 따로 조절할 수 있다.
+- **문장을 표시할 때**는 글자를 드래그하고 <kbd>Ctrl</kbd> + <kbd>H</kbd>를 누른다. 본문에서 형광펜 표시를 클릭하면 지워진다. 페이지 메모는 <kbd>Ctrl</kbd> + <kbd>M</kbd>으로 남긴다.
+- **읽던 문장을 찾을 때**는 <kbd>Ctrl</kbd> + <kbd>F</kbd>로 본문을 검색하거나 오른쪽 주석 목록에서 메모를 선택한다. 텍스트가 없는 스캔본에서는 검색과 텍스트 형광펜을 사용할 수 없다.
+- **필요한 쪽만 모을 때**는 **쪽 편집**에서 순서를 바꾸거나 쪽을 추출한다. 여러 파일을 한 권으로 만들려면 **PDF 병합**에서 위에서 아래로 순서를 정한다.
+
+### 주석을 저장할 때
+
+**저장**(<kbd>Ctrl</kbd> + <kbd>S</kbd>)을 처음 누르면 주석을 포함할 PDF 사본의 위치를 묻는다. 원본은 그대로 두고, 같은 탭에서 다시 저장하면 그 사본을 갱신한다. 다른 파일로 남기려면 **다른 이름으로 저장**을 선택한다.
+
+앱은 읽던 위치와 배율을 자동으로 기억한다. 파일명 앞에 **●**가 보이면 아직 저장하지 않은 주석 변경이 있다.
+
+### 이전 버전에서 업데이트할 때
+
+**0.9.8 설치본**에서는 문서를 저장하고 Leaf PDF를 완전히 종료한 뒤 [0.9.8 → 0.9.9 패치 · 8.8 MB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-from-0.9.8.exe)를 실행한다. 0.9.8의 앱 내 업데이트는 전체 설치 파일을 받으므로, 작은 패치만 받으려면 이 링크를 이용한다.
+
+0.9.9부터는 앱을 열 때 새 버전을 확인하고, 호환되는 패치가 있으면 **변경 파일**과 용량을 표시한다. **다운로드 → 업데이트하고 다시 시작**을 선택하면 적용한다. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd>로 현재 버전을 확인할 수 있다.
+
+[개인정보 안내](PRIVACY.md#한국어) · [오류 제보 및 기능 제안](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
+
+## English
+
+### Getting started
+
+[Download the Windows installer](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-Setup.exe) and run it. It includes Python. You can add a desktop shortcut during setup and use the reader without an account.
+
+The interface is in Korean. Click **열기** (Open) or drag a PDF into the window. Select **두 쪽 보기** (Two-page view) to read facing pages as shown above. Select it again to return to a single page without losing your place.
+
+### Everyday shortcuts
+
+- **Compare a passage with its references.** Select **독립 분할** (Split view). Keep the passage on one side while you scroll and zoom through the references on the other.
+- **Mark a sentence.** Select the text and press <kbd>Ctrl</kbd> + <kbd>H</kbd>. Click the highlight on the page to remove it. Press <kbd>Ctrl</kbd> + <kbd>M</kbd> to add a page note.
+- **Find a passage.** Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to search, or select a note in the right sidebar to jump to it. Search and text highlighting require a PDF with selectable text.
+- **Organize pages.** Use **쪽 편집** (Edit pages) to reorder or extract pages. Choose **PDF 병합** (Merge PDFs) to combine files in the order listed, from top to bottom.
+
+### Saving your annotations
+
+The first time you press <kbd>Ctrl</kbd> + <kbd>S</kbd> in a tab, choose where to save the annotated PDF. Leaf PDF keeps the original intact and updates the same copy when you save again in that tab. Choose **다른 이름으로 저장** (Save As) to pick a new destination.
+
+Leaf PDF remembers your reading position and zoom level automatically. A **●** before the filename means you have unsaved annotation changes.
+
+### Updating from an earlier version
+
+**If you have 0.9.8 installed**, save your work, close Leaf PDF completely and run the [0.9.8 to 0.9.9 patch · 8.8 MB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/LeafPDF-0.9.9-from-0.9.8.exe). Use this link for the smaller download. The in-app updater in 0.9.8 downloads the full installer.
+
+Starting with 0.9.9, Leaf PDF checks for updates at launch. When a compatible patch is available, the app shows **변경 파일** (Changed files) and the download size. Select **다운로드** (Download), then **업데이트하고 다시 시작** (Update and restart). Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> to see your version.
+
+[Privacy notice](PRIVACY.md#english) · [Report a bug or suggest a feature](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
+
+---
+
+**파일 확인 · File verification**
+
+[0.9.9 파일 해시](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/SHA256SUMS.txt)에서 설치 파일과 패치의 SHA-256 값을 확인할 수 있다. 두 실행 파일에는 Windows 게시자 서명이 없다. 설치하려면 GitHub의 **Assets**에서 용도에 맞는 `.exe` 파일을 선택한다.
+
+Compare the installer or patch with the [0.9.9 SHA-256 checksums](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.9/SHA256SUMS.txt). Neither executable has a Windows publisher signature. Choose the appropriate `.exe` under **Assets**. The **Source code** archives contain repository files only.
