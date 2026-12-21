@@ -4,7 +4,7 @@
 
 ## 한국어
 
-Windows용 Leaf PDF 0.9.13 기준 · [사용 안내로 돌아가기](README.md#한국어)
+Windows용 Leaf PDF 0.9.14 기준 · [사용 안내로 돌아가기](README.md#한국어)
 
 ### 문서와 읽기 기록
 
@@ -26,7 +26,7 @@ GitHub에서 설치 파일을 받는다. 인터넷에 연결한 상태에서 처
 
 ### 이전 버전의 사용 시간
 
-0.9.13은 사용 시간을 측정하거나 전송하지 않는다. 이전 동의는 오류 보고에 적용하지 않는다. 0.9.12에서 시간 공유를 켰다면 업데이트하거나 **Ctrl+Alt+U**에서 공유를 끌 때까지 앱이 측정과 전송을 시도할 수 있다. 서버는 새 시간 기록을 저장하지 않는다. 이미 저장된 비공개 기록은 이번 변경으로 삭제하지 않았다.
+0.9.14은 사용 시간을 측정하거나 전송하지 않는다. 이전 동의는 오류 보고에 적용하지 않는다. 0.9.12에서 시간 공유를 켰다면 업데이트하거나 **Ctrl+Alt+U**에서 공유를 끌 때까지 앱이 측정과 전송을 시도할 수 있다. 서버는 새 시간 기록을 저장하지 않는다. 이미 저장된 비공개 기록은 이번 변경으로 삭제하지 않았다.
 
 ### 문의 전에 확인할 사항
 
@@ -34,7 +34,7 @@ GitHub에서 설치 파일을 받는다. 인터넷에 연결한 상태에서 처
 
 ## English
 
-Leaf PDF 0.9.13 for Windows · [Back to the guide](README.md#english)
+Leaf PDF 0.9.14 for Windows · [Back to the guide](README.md#english)
 
 ### Documents and reading history
 
@@ -56,7 +56,7 @@ Reports exclude installation identifiers and raw error messages. Neither updates
 
 ### Usage time in earlier versions
 
-Version 0.9.13 does not measure or send usage time. Previous consent does not enable error reports. If you enabled time sharing in 0.9.12, that version may continue measuring time and attempting uploads until you update or switch sharing off with **Ctrl+Alt+U**. The service discards those uploads. Previously saved private records were retained.
+Version 0.9.14 does not measure or send usage time. Previous consent does not enable error reports. If you enabled time sharing in 0.9.12, that version may continue measuring time and attempting uploads until you update or switch sharing off with **Ctrl+Alt+U**. The service discards those uploads. Previously saved private records were retained.
 
 ### Before posting an issue
 

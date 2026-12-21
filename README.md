@@ -20,6 +20,8 @@
 
 ### 자주 쓰는 기능
 
+- **두 PDF를 나란히 읽을 때**는 **나란히 보기**(Ctrl+Shift+2)를 누른다. 파일이 하나만 열려 있으면 두 번째 PDF를 선택한다. 양쪽의 배율과 쪽을 따로 조절하고, 오른쪽 문서를 편집하려면 양방향 화살표로 좌우를 바꾼다.
+- **삭제와 복원**에는 Delete, Ctrl+Z(실행 취소), Ctrl+Y(다시 실행)를 쓴다. Delete는 주석 목록에서 선택한 주석을, 본문에서 현재 쪽을, 쪽 편집에서 선택한 여러 쪽을 지운다.
 - **본문과 참고 문헌을 대조할 때**는 **독립 분할**을 누른다. 한쪽에 본문을 띄워 두고 다른 쪽에서 참고 문헌을 찾는다. 양쪽의 위치와 배율을 따로 조절할 수 있다.
 - **문장을 표시할 때**는 글자를 드래그하고 <kbd>Ctrl</kbd> + <kbd>H</kbd>를 누른다. 본문에서 형광펜 표시를 클릭하면 지워진다. 페이지 메모는 <kbd>Ctrl</kbd> + <kbd>M</kbd>으로 남긴다.
 - **읽던 문장을 찾을 때**는 <kbd>Ctrl</kbd> + <kbd>F</kbd>로 본문을 검색하거나 오른쪽 주석 목록에서 메모를 선택한다. 텍스트가 없는 스캔본에서는 검색과 텍스트 형광펜을 사용할 수 없다.
@@ -29,24 +31,26 @@
 
 **저장**(<kbd>Ctrl</kbd> + <kbd>S</kbd>)을 처음 누르면 주석을 포함할 PDF 사본의 위치를 묻는다. 원본은 그대로 두고, 같은 탭에서 다시 저장하면 그 사본을 갱신한다. 다른 파일로 남기려면 **다른 이름으로 저장**을 선택한다.
 
-앱은 읽던 위치와 배율을 자동으로 기억한다. 파일명 앞에 **●**가 보이면 아직 저장하지 않은 주석 변경이 있다.
+앱은 읽던 위치와 배율을 자동으로 기억한다. 파일명 앞에 **●**가 보이면 아직 저장하지 않은 주석 또는 쪽 변경이 있다.
 
 ### 업데이트
 
 앱을 열면 새 버전을 확인한다. 알림에서 설치 여부를 선택한다. 직접 설치하려면 문서를 저장하고 앱을 종료한 뒤 아래 파일 중 하나를 실행한다. **Ctrl+Alt+U**로 현재 버전을 확인할 수 있다.
 
-| 현재 버전 | 0.9.13 다운로드 |
+| 현재 버전 | 0.9.14 다운로드 |
 | --- | --- |
-| 처음 설치하거나 버전을 모를 때 | [전체 설치 파일 · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Setup.exe) |
-| 0.9.12 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Patch.exe) |
-| 0.9.9 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-from-0.9.9.exe) |
-| 0.9.8 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-Setup.exe) |
+| 처음 설치하거나 버전을 모를 때 | [전체 설치 파일 · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Setup.exe) |
+| 0.9.13 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Patch.exe) |
+| 0.9.12 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.12.exe) |
+| 0.9.11 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.11.exe) |
+| 0.9.9 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.9.exe) |
+| 0.9.8 | [호환 설치 · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-Setup.exe) |
 
-패치가 맞지 않으면 전체 설치 파일을 사용한다. [0.9.13 라이브러리 소스](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Library-Sources.zip)는 별도로 무료 제공하며 설치에 필요하지 않다.
+패치가 맞지 않으면 전체 설치 파일을 사용한다. [0.9.14 라이브러리 소스](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Library-Sources.zip)는 별도로 무료 제공하며 설치에 필요하지 않다.
 
 ### 오류 정보 전송
 
-0.9.13은 사용 시간을 측정하거나 보내지 않는다. **자동으로 보내기**를 선택하면 오류가 발생했을 때 오류 종류와 앱 버전을 보낸다. 기본 선택은 **보내지 않기**이며 어느 쪽을 선택해도 모든 기능을 쓸 수 있다. **Ctrl+Alt+U**에서 언제든 변경할 수 있다.
+0.9.14은 사용 시간을 측정하거나 보내지 않는다. **자동으로 보내기**를 선택하면 오류가 발생했을 때 오류 종류와 앱 버전을 보낸다. 기본 선택은 **보내지 않기**이며 어느 쪽을 선택해도 모든 기능을 쓸 수 있다. **Ctrl+Alt+U**에서 언제든 변경할 수 있다.
 
 [개인정보 안내](PRIVACY.md#한국어) · [오류 제보 및 기능 제안](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 
@@ -60,6 +64,8 @@ The interface is in Korean. Click **열기** (Open) or drag a PDF into the windo
 
 ### Everyday shortcuts
 
+- **Read two PDFs side by side.** Select **나란히 보기** (Ctrl+Shift+2) and choose a second PDF if prompted. Navigate and zoom independently. Use the double arrow to swap sides and edit the file on the right.
+- **Delete and restore.** Press Delete to remove a selected annotation in the sidebar, the current page in the document or selected pages in the page organizer. Press Ctrl+Z to undo and Ctrl+Y to redo.
 - **Compare a passage with its references.** Select **독립 분할** (Split view). Keep the passage on one side while you scroll and zoom through the references on the other.
 - **Mark a sentence.** Select the text and press <kbd>Ctrl</kbd> + <kbd>H</kbd>. Click the highlight on the page to remove it. Press <kbd>Ctrl</kbd> + <kbd>M</kbd> to add a page note.
 - **Find a passage.** Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to search, or select a note in the right sidebar to jump to it. Search and text highlighting require a PDF with selectable text.
@@ -69,24 +75,26 @@ The interface is in Korean. Click **열기** (Open) or drag a PDF into the windo
 
 The first time you press <kbd>Ctrl</kbd> + <kbd>S</kbd> in a tab, choose where to save the annotated PDF. Leaf PDF keeps the original intact and updates the same copy when you save again in that tab. Choose **다른 이름으로 저장** (Save As) to pick a new destination.
 
-Leaf PDF remembers your reading position and zoom level automatically. A **●** before the filename means you have unsaved annotation changes.
+Leaf PDF remembers your reading position and zoom level automatically. A **●** before the filename means you have unsaved changes to annotations or pages.
 
 ### Updates
 
 Leaf PDF checks for updates at startup. Choose whether to install when prompted. To update manually, press **Ctrl+Alt+U** to check your version, save your documents, close the app and run one file.
 
-| Current version | Download 0.9.13 |
+| Current version | Download 0.9.14 |
 | --- | --- |
-| First install or unsure | [Full installer · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Setup.exe) |
-| 0.9.12 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Patch.exe) |
-| 0.9.9 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-from-0.9.9.exe) |
-| 0.9.8 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-0.9.13-Setup.exe) |
+| First install or unsure | [Full installer · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Setup.exe) |
+| 0.9.13 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Patch.exe) |
+| 0.9.12 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.12.exe) |
+| 0.9.11 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.11.exe) |
+| 0.9.9 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-from-0.9.9.exe) |
+| 0.9.8 | [Compatibility setup · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-0.9.14-Setup.exe) |
 
-Use the full installer if a patch cannot be applied. The [corresponding library sources for 0.9.13](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.13/LeafPDF-Library-Sources.zip) are free to download separately. They are optional for installation.
+Use the full installer if a patch cannot be applied. The [corresponding library sources for 0.9.14](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v0.9.14/LeafPDF-Library-Sources.zip) are free to download separately. They are optional for installation.
 
 ### Optional error reports
 
-Version 0.9.13 does not measure or send usage time. Select **자동으로 보내기** (Send automatically) to report the error category and app version when a problem occurs. The default is **보내지 않기** (Do not send). All features remain available either way. Press **Ctrl+Alt+U** to change this later.
+Version 0.9.14 does not measure or send usage time. Select **자동으로 보내기** (Send automatically) to report the error category and app version when a problem occurs. The default is **보내지 않기** (Do not send). All features remain available either way. Press **Ctrl+Alt+U** to change this later.
 
 [Privacy notice](PRIVACY.md#english) · [Report a bug or suggest a feature](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 
