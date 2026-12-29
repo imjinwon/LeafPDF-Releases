@@ -22,6 +22,8 @@
 
 ### 자주 쓰는 기능
 
+- **여러 창을 하나로 모으려면** 문서 탭을 다른 창의 탭 줄로 끈다. 현재 탭 앞에 놓으면 옮긴 PDF가 열리고 뒤에 놓으면 읽던 PDF가 그대로 보인다. 탭을 옮길 두 창 모두 1.9.5 이상이어야 한다.
+- **본문을 넓게 보려면** 왼쪽 **목차**나 오른쪽 **주석** 제목을 눌러 접는다. 상단의 같은 버튼을 누르면 다시 열린다. 창 폭이 좁아지면 탭과 보기·편집 도구가 한 줄에 표시된다.
 - **PDF 두 개를 나란히 읽으려면** 문서 탭을 본문 왼쪽이나 오른쪽으로 끌어 놓는다. 초록색 테두리가 있는 문서에 상단 도구와 목차·주석 목록이 연결된다. 다른 쪽 본문을 클릭하면 두 문서의 위치를 유지하면서 편집 대상을 바꿀 수 있다. **나란히 보기**(Ctrl+Shift+2)를 다시 누르면 한 문서로 돌아간다.
 - **쪽을 넘기려면** 본문에서 ← 또는 →를 누르거나 상단의 **이전 쪽·다음 쪽**을 누른다. 두 쪽 보기에서는 두 쪽씩, 독립 분할과 나란히 보기에서는 선택한 창만 이동한다. 검색이나 페이지 입력 중에는 커서가 이동한다. 방문 기록은 Alt+← 또는 Alt+→로 이동한다.
 - **삭제와 복원**에는 Delete, Ctrl+Z(실행 취소), Ctrl+Y(다시 실행)를 쓴다. Delete는 주석 목록에서 선택한 주석을, 본문에서 현재 쪽을, 쪽 편집에서 선택한 여러 쪽을 지운다.
@@ -38,31 +40,32 @@
 
 ### 업데이트
 
-**0.9.15, 1.9.1, 1.9.2, 1.9.3 사용자는 앱을 다시 열고 ‘업데이트하고 다시 시작’을 누른다.**
+**0.9.15, 1.9.1, 1.9.2, 1.9.3, 1.9.4 사용자는 앱을 다시 열고 ‘업데이트하고 다시 시작’을 누른다.**
 
-**0.9.11~0.9.14에서는 1.9.4를 한 번 직접 설치해야 한다.** 이 버전들은 업데이트 서명 확인에 필요한 모듈이 누락되어 새 버전 알림이 뜨지 않는다. 아래에서 사용 중인 버전의 패치 하나를 선택한다. 1.9.4는 구버전의 잔여 파일 중 경로와 내용이 모두 일치하는 파일만 설치 폴더 옆 별도 폴더에 백업한다.
+**0.9.11~0.9.14에서는 1.9.5를 한 번 직접 설치해야 한다.** 이 버전들은 업데이트 서명 확인에 필요한 모듈이 누락되어 새 버전 알림이 뜨지 않는다. 아래에서 사용 중인 버전의 패치 하나를 선택한다. 1.9.5는 구버전의 잔여 파일 중 경로와 내용이 모두 일치하는 파일만 설치 폴더 옆 별도 폴더에 백업한다.
 
 앱을 열면 새 버전을 확인한다. 알림에서 설치 여부를 선택한다. 직접 설치하려면 문서를 저장하고 앱을 종료한 뒤 아래 파일 중 하나를 실행한다. **Ctrl+Alt+U**로 현재 버전을 확인할 수 있다.
 
-| 현재 버전 | 1.9.4 다운로드 |
+| 현재 버전 | 1.9.5 다운로드 |
 | --- | --- |
-| 처음 설치하거나 버전을 모를 때 | [전체 설치 파일 · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Setup.exe) |
-| 1.9.3 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Patch.exe) |
-| 1.9.2 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-1.9.2.exe) |
-| 1.9.1 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-1.9.1.exe) |
-| 0.9.15 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.15.exe) |
-| 0.9.14 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.14.exe) |
-| 0.9.13 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.13.exe) |
-| 0.9.12 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.12.exe) |
-| 0.9.11 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.11.exe) |
-| 0.9.9 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.9.exe) |
-| 0.9.8 | [호환 설치 · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-Setup.exe) |
+| 처음 설치하거나 버전을 모를 때 | [전체 설치 파일 · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Setup.exe) |
+| 1.9.4 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Patch.exe) |
+| 1.9.3 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.3.exe) |
+| 1.9.2 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.2.exe) |
+| 1.9.1 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.1.exe) |
+| 0.9.15 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.15.exe) |
+| 0.9.14 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.14.exe) |
+| 0.9.13 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.13.exe) |
+| 0.9.12 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.12.exe) |
+| 0.9.11 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.11.exe) |
+| 0.9.9 | [패치 · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.9.exe) |
+| 0.9.8 | [호환 설치 · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-Setup.exe) |
 
-패치가 맞지 않으면 전체 설치 파일을 사용한다. [1.9.4 라이브러리 소스](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Library-Sources.zip)는 별도로 무료 제공하며 설치에 필요하지 않다.
+패치가 맞지 않으면 전체 설치 파일을 사용한다. [1.9.5 라이브러리 소스](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Library-Sources.zip)는 별도로 무료 제공하며 설치에 필요하지 않다.
 
 ### 오류 정보 전송
 
-1.9.4는 사용 시간을 측정하거나 보내지 않는다. **자동으로 보내기**를 선택하면 오류가 발생했을 때 오류 종류와 앱 버전을 보낸다. 기본 선택은 **보내지 않기**이며 어느 쪽을 선택해도 모든 기능을 쓸 수 있다. **Ctrl+Alt+U**에서 언제든 변경할 수 있다.
+1.9.5는 사용 시간을 측정하거나 보내지 않는다. **자동으로 보내기**를 선택하면 오류가 발생했을 때 오류 종류와 앱 버전을 보낸다. 기본 선택은 **보내지 않기**이며 어느 쪽을 선택해도 모든 기능을 쓸 수 있다. **Ctrl+Alt+U**에서 언제든 변경할 수 있다.
 
 [개인정보 안내](PRIVACY.md#한국어) · [오류 제보 및 기능 제안](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 
@@ -78,6 +81,8 @@ To open PDFs in Leaf PDF by default, choose **기본 PDF 앱 설정** on the las
 
 ### Everyday shortcuts
 
+- **Bring windows together.** Drag a document tab to the tab bar of another window. Drop it before the active tab to show the incoming PDF, or after it to keep the current PDF visible. Both windows need version 1.9.5 or later.
+- **Make room for reading.** Click the outline or annotations heading to hide the panel. Use the toolbar to reopen it. Tabs and viewing tools share a row in narrow windows.
 - **Read two PDFs side by side.** Drag a tab onto the left or right half of the reading area. Click either document to connect it to the toolbar, outline and annotations. A green border marks the active document. Press **나란히 보기** (Ctrl+Shift+2) again to return to one document.
 - **Turn pages** with ← or → in the document or the previous and next buttons. Two-page mode turns one spread at a time. Split and side-by-side modes turn pages only in the active pane. Use Alt+← and Alt+→ for reading history.
 - **Delete and restore.** Press Delete to remove a selected annotation in the sidebar, the current page in the document or selected pages in the page organizer. Press Ctrl+Z to undo and Ctrl+Y to redo.
@@ -94,31 +99,32 @@ Leaf PDF remembers your reading position and zoom level automatically. A **●**
 
 ### Updates
 
-**On 0.9.15, 1.9.1, 1.9.2 or 1.9.3, reopen Leaf PDF and choose Update and restart.**
+**On 0.9.15, 1.9.1, 1.9.2, 1.9.3 or 1.9.4, reopen Leaf PDF and choose Update and restart.**
 
-**Versions 0.9.11 through 0.9.14 require a one-time manual update to 1.9.4.** A missing signature verification module prevented the update prompt from appearing. Choose the patch for your current version below. Version 1.9.4 backs up known leftover files to a separate folder beside the installation directory when both their paths and contents match.
+**Versions 0.9.11 through 0.9.14 require a one-time manual update to 1.9.5.** A missing signature verification module prevented the update prompt from appearing. Choose the patch for your current version below. Version 1.9.5 backs up known leftover files to a separate folder beside the installation directory when both their paths and contents match.
 
 Leaf PDF checks for updates at startup. Choose whether to install when prompted. To update manually, press **Ctrl+Alt+U** to check your version, save your documents, close the app and run one file.
 
-| Current version | Download 1.9.4 |
+| Current version | Download 1.9.5 |
 | --- | --- |
-| First install or unsure | [Full installer · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Setup.exe) |
-| 1.9.3 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Patch.exe) |
-| 1.9.2 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-1.9.2.exe) |
-| 1.9.1 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-1.9.1.exe) |
-| 0.9.15 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.15.exe) |
-| 0.9.14 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.14.exe) |
-| 0.9.13 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.13.exe) |
-| 0.9.12 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.12.exe) |
-| 0.9.11 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.11.exe) |
-| 0.9.9 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-from-0.9.9.exe) |
-| 0.9.8 | [Compatibility setup · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-1.9.4-Setup.exe) |
+| First install or unsure | [Full installer · 30.6 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Setup.exe) |
+| 1.9.4 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Patch.exe) |
+| 1.9.3 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.3.exe) |
+| 1.9.2 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.2.exe) |
+| 1.9.1 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-1.9.1.exe) |
+| 0.9.15 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.15.exe) |
+| 0.9.14 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.14.exe) |
+| 0.9.13 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.13.exe) |
+| 0.9.12 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.12.exe) |
+| 0.9.11 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.11.exe) |
+| 0.9.9 | [Patch · 8.9 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-from-0.9.9.exe) |
+| 0.9.8 | [Compatibility setup · 9.0 MiB](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-1.9.5-Setup.exe) |
 
-Use the full installer if a patch cannot be applied. The [corresponding library sources for 1.9.4](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.4/LeafPDF-Library-Sources.zip) are free to download separately. They are optional for installation.
+Use the full installer if a patch cannot be applied. The [corresponding library sources for 1.9.5](https://github.com/imjinwon/LeafPDF-Releases/releases/download/v1.9.5/LeafPDF-Library-Sources.zip) are free to download separately. They are optional for installation.
 
 ### Optional error reports
 
-Version 1.9.4 does not measure or send usage time. Select **자동으로 보내기** (Send automatically) to report the error category and app version when a problem occurs. The default is **보내지 않기** (Do not send). All features remain available either way. Press **Ctrl+Alt+U** to change this later.
+Version 1.9.5 does not measure or send usage time. Select **자동으로 보내기** (Send automatically) to report the error category and app version when a problem occurs. The default is **보내지 않기** (Do not send). All features remain available either way. Press **Ctrl+Alt+U** to change this later.
 
 [Privacy notice](PRIVACY.md#english) · [Report a bug or suggest a feature](https://github.com/imjinwon/LeafPDF-Releases/issues/new/choose)
 
